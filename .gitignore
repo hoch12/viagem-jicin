@@ -1,0 +1,5 @@
+.DS_Store
+README.html
+*.zip
+data/cache/*.xml
+/vendor/
