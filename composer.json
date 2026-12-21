@@ -1,0 +1,19 @@
+{
+    "name": "viagem/jicin-parcely",
+    "description": "Katastrální mapa parcel okresu Jičín nad otevřenými daty ČÚZK",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "ext-curl": "*",
+        "ext-zip": "*",
+        "ext-xmlreader": "*",
+        "ext-dom": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
